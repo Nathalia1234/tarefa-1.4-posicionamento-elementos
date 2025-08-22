@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tarefa 1.4 — Posicionamento de Elementos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Tarefa 1.4 — Posicionamento de elementos</h1>
+    <p class="subtitle">Caixas quase encostando pelas quinas + tabuleiro de jogo da velha. </p>
+  </header>
+
+  <main class="container">
+    <!-- ===== Zig-zag de caixas (quinas se encontram) ===== -->
+    <section aria-labelledby="zigzag-title">
+    <h2 id="zigzag-title">Zig-zag de Caixas</h2>
+
+    <div class="zigzag-grid">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+    </section>
+
+
+    <!-- ===== Jogo da velha (apenas tabuleiro) ===== -->
+    <section aria-labelledby="ttt-title" class="ttt-wrap">
+      <h2 id="ttt-title">Jogo da Velha</h2>
+      <div class="tictactoe" role="img" aria-label="Tabuleiro 3 por 3 do jogo da velha"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Feito com HTML & CSS.</p>
+  </footer>
+</body>
+</html>
